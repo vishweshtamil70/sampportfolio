@@ -1,0 +1,18 @@
+{
+  "name": "student-portfolio-software",
+  "version": "1.0.0",
+  "description": "Premium college student portfolio website and integrated local administration dashboard software.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000 -c-1"
+  },
+  "keywords": [
+    "portfolio",
+    "cms",
+    "resume-builder",
+    "student",
+    "vanilla-js"
+  ],
+  "author": "Alex Rivera",
+  "license": "MIT"
+}
